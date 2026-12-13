@@ -1,0 +1,14 @@
+[
+  {
+    "context": "Terminal",
+    "bindings": {
+      "shift-enter": ["terminal::SendText", "\u001b\r"]
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "delete": ["project_panel::Trash", { "skip_prompt": true }]
+    }
+  }
+]

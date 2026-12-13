@@ -1,0 +1,100 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "cli_default_open_behavior": "existing_window",
+  "buffer_line_height": "comfortable",
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "effort": "xhigh",
+        "mode": "bypassPermissions"
+      },
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  "theme": {
+    "mode": "dark",
+    "light": "GitHub Light",
+    "dark": "GitHub Dark Dimmed"
+  },
+  "icon_theme": "Material Icon Theme",
+  "auto_install_extensions": {
+    "github-theme": true,
+    "docker-compose": true,
+    "cedar": true
+  },
+  "ui_font_family": "Segoe UI",
+  "ui_font_size": 16.0,
+  "buffer_font_family": "Consolas",
+  "buffer_font_size": 14.0,
+  "minimap": {
+    "show": "always"
+  },
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "enabled": true
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "format_on_save": "off",
+  "remove_trailing_whitespace_on_save": false,
+  "ensure_final_newline_on_save": false,
+  "show_edit_predictions": false,
+  "file_types": {
+    "tailwindcss": ["*.css"]
+  },
+  "terminal": {
+    "scroll_multiplier": 3.0
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left",
+    "file_icons": true
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left"
+  },
+  "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "expand_terminal_card": false,
+    "expand_edit_card": false,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "context_servers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    }
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  }
+}
